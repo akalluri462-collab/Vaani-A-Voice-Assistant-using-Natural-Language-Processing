@@ -1,0 +1,2 @@
+# Vaani-A-Voice-Assistant-using-Natural-Language-Processing
+Vaani is a voice assistant web app built with Python and Streamlit. The user speaks or types a request; the app recognises speech, preprocesses the text with NLTK, detects the intent using rule scoring with a cosine-similarity fallback, and replies in text and speech. It handles timers, reminders, notes, lists, weather, news, maths, conversions 
