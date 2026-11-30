@@ -1,0 +1,2 @@
+# Optional: nicer neural voices (male and female, adjustable speed): "Edge neural" in the sidebar
+edge-tts>=6.1.0

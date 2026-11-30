@@ -1,0 +1,76 @@
+{
+ "profile": {
+  "name": "Gopi",
+  "city": "Rajkot"
+ },
+ "notes": [
+  {
+   "id": 2,
+   "text": "buy milk",
+   "time": "2026-11-25T11:14"
+  },
+  {
+   "id": 5,
+   "text": "Add vegtables ",
+   "time": "2026-11-25T13:21"
+  },
+  {
+   "id": 6,
+   "text": "Add mutton to my shopping list",
+   "time": "2026-11-25T13:22"
+  },
+  {
+   "id": 7,
+   "text": "buy milk",
+   "time": "2026-11-25T13:22"
+  },
+  {
+   "id": 14,
+   "text": "buy milk",
+   "time": "2026-11-27T13:04"
+  }
+ ],
+ "todos": {
+  "to-do": [],
+  "shopping": []
+ },
+ "reminders": [],
+ "timers": [
+  {
+   "id": 1,
+   "label": "",
+   "seconds": 300,
+   "end": "2026-11-25T01:07:47.083020",
+   "announced": true
+  },
+  {
+   "id": 3,
+   "label": "",
+   "seconds": 60,
+   "end": "2026-11-25T11:16:05.312506",
+   "announced": true
+  },
+  {
+   "id": 4,
+   "label": "",
+   "seconds": 30,
+   "end": "2026-11-25T11:16:58.546527",
+   "announced": true
+  },
+  {
+   "id": 12,
+   "label": "",
+   "seconds": 300,
+   "end": "2026-11-25T23:36:24.976452",
+   "announced": true
+  },
+  {
+   "id": 13,
+   "label": "",
+   "seconds": 30,
+   "end": "2026-11-27T12:26:41.068414",
+   "announced": true
+  }
+ ],
+ "next_id": 15
+}

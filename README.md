@@ -1,2 +1,5 @@
-# Vaani-A-Voice-Assistant-using-Natural-Language-Processing
-Vaani is a voice assistant web app built with Python and Streamlit. The user speaks or types a request; the app recognises speech, preprocesses the text with NLTK, detects the intent using rule scoring with a cosine-similarity fallback, and replies in text and speech. It handles timers, reminders, notes, lists, weather, news, maths, conversions 
+# data folder
+
+`assistant_data.json` is created automatically the first time you use a timer, reminder, note,
+to-do list or tell Vaani your name. It keeps them after you close the app.
+Delete the file to forget everything. Do not share it: it contains your notes and name.
